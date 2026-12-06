@@ -1,7 +1,7 @@
 url: https://api.konyogony.dev/get-stats
-status: up
-code: 200
-responseTime: 318
-lastUpdated: 2026-12-05T03:58:53.802Z
+status: down
+code: 404
+responseTime: 297
+lastUpdated: 2026-12-06T00:16:22.725Z
 startTime: 2026-09-21T14:18:11.489Z
 generator: Upptime <https://github.com/upptime/upptime>
