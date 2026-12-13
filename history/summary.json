@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 256,
     "timeDay": 209,
-    "timeWeek": 242,
-    "timeMonth": 232,
+    "timeWeek": 225,
+    "timeMonth": 231,
     "timeYear": 256,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 237,
     "timeDay": 472,
-    "timeWeek": 245,
-    "timeMonth": 204,
+    "timeWeek": 250,
+    "timeMonth": 205,
     "timeYear": 237,
     "dailyMinutesDown": {}
   },
@@ -48,8 +48,8 @@
     "uptimeYear": "100.00%",
     "time": 255,
     "timeDay": 234,
-    "timeWeek": 231,
-    "timeMonth": 252,
+    "timeWeek": 220,
+    "timeMonth": 254,
     "timeYear": 255,
     "dailyMinutesDown": {}
   },
@@ -66,8 +66,8 @@
     "uptimeYear": "100.00%",
     "time": 229,
     "timeDay": 163,
-    "timeWeek": 185,
-    "timeMonth": 207,
+    "timeWeek": 183,
+    "timeMonth": 209,
     "timeYear": 229,
     "dailyMinutesDown": {}
   },
@@ -77,15 +77,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.konyogony.dev.ico",
     "slug": "stats-api",
     "status": "up",
-    "uptime": "97.77%",
+    "uptime": "97.79%",
     "uptimeDay": "100.00%",
-    "uptimeWeek": "95.57%",
+    "uptimeWeek": "99.56%",
     "uptimeMonth": "98.98%",
-    "uptimeYear": "97.77%",
+    "uptimeYear": "97.79%",
     "time": 457,
     "timeDay": 447,
-    "timeWeek": 443,
-    "timeMonth": 436,
+    "timeWeek": 470,
+    "timeMonth": 433,
     "timeYear": 457,
     "dailyMinutesDown": {
       "2026-09-26": 562,
@@ -107,7 +107,7 @@
     "uptimeYear": "100.00%",
     "time": 158,
     "timeDay": 162,
-    "timeWeek": 203,
+    "timeWeek": 210,
     "timeMonth": 152,
     "timeYear": 158,
     "dailyMinutesDown": {}
@@ -125,8 +125,8 @@
     "uptimeYear": "99.97%",
     "time": 1279,
     "timeDay": 1034,
-    "timeWeek": 1097,
-    "timeMonth": 1019,
+    "timeWeek": 1102,
+    "timeMonth": 1018,
     "timeYear": 1279,
     "dailyMinutesDown": {
       "2026-10-11": 36
@@ -145,8 +145,8 @@
     "uptimeYear": "99.97%",
     "time": 2173,
     "timeDay": 1659,
-    "timeWeek": 1830,
-    "timeMonth": 1657,
+    "timeWeek": 1846,
+    "timeMonth": 1658,
     "timeYear": 2173,
     "dailyMinutesDown": {
       "2026-10-11": 35
@@ -165,8 +165,8 @@
     "uptimeYear": "99.97%",
     "time": 2055,
     "timeDay": 1673,
-    "timeWeek": 1740,
-    "timeMonth": 1601,
+    "timeWeek": 1750,
+    "timeMonth": 1602,
     "timeYear": 2055,
     "dailyMinutesDown": {
       "2026-10-11": 35
@@ -185,8 +185,8 @@
     "uptimeYear": "99.97%",
     "time": 2253,
     "timeDay": 1729,
-    "timeWeek": 1882,
-    "timeMonth": 1733,
+    "timeWeek": 1899,
+    "timeMonth": 1731,
     "timeYear": 2253,
     "dailyMinutesDown": {
       "2026-10-11": 34
@@ -205,7 +205,7 @@
     "uptimeYear": "99.97%",
     "time": 2134,
     "timeDay": 1875,
-    "timeWeek": 1897,
+    "timeWeek": 1927,
     "timeMonth": 1693,
     "timeYear": 2134,
     "dailyMinutesDown": {
@@ -217,16 +217,16 @@
     "url": "https://konyogony.dev/s/steam",
     "icon": "https://icons.duckduckgo.com/ip3/konyogony.dev.ico",
     "slug": "redirect-steam",
-    "status": "down",
-    "uptime": "86.12%",
-    "uptimeDay": "94.76%",
-    "uptimeWeek": "99.25%",
-    "uptimeMonth": "93.06%",
-    "uptimeYear": "86.12%",
+    "status": "up",
+    "uptime": "85.35%",
+    "uptimeDay": "21.15%",
+    "uptimeWeek": "88.74%",
+    "uptimeMonth": "90.64%",
+    "uptimeYear": "85.35%",
     "time": 380,
-    "timeDay": 184,
-    "timeWeek": 355,
-    "timeMonth": 418,
+    "timeDay": 296,
+    "timeWeek": 338,
+    "timeMonth": 416,
     "timeYear": 380,
     "dailyMinutesDown": {
       "2026-09-23": 294,
@@ -270,7 +270,8 @@
       "2026-11-26": 169,
       "2026-11-25": 229,
       "2026-11-29": 521,
-      "2026-12-12": 75
+      "2026-12-13": 418,
+      "2026-12-12": 717
     }
   },
   {
@@ -286,8 +287,8 @@
     "uptimeYear": "100.00%",
     "time": 416,
     "timeDay": 607,
-    "timeWeek": 425,
-    "timeMonth": 457,
+    "timeWeek": 424,
+    "timeMonth": 454,
     "timeYear": 416,
     "dailyMinutesDown": {}
   },
@@ -304,8 +305,8 @@
     "uptimeYear": "100.00%",
     "time": 193,
     "timeDay": 185,
-    "timeWeek": 198,
-    "timeMonth": 183,
+    "timeWeek": 199,
+    "timeMonth": 181,
     "timeYear": 193,
     "dailyMinutesDown": {}
   },
@@ -322,8 +323,8 @@
     "uptimeYear": "100.00%",
     "time": 422,
     "timeDay": 391,
-    "timeWeek": 381,
-    "timeMonth": 482,
+    "timeWeek": 379,
+    "timeMonth": 485,
     "timeYear": 422,
     "dailyMinutesDown": {}
   }
