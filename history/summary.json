@@ -217,15 +217,15 @@
     "url": "https://konyogony.dev/s/steam",
     "icon": "https://icons.duckduckgo.com/ip3/konyogony.dev.ico",
     "slug": "redirect-steam",
-    "status": "down",
-    "uptime": "86.11%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "88.73%",
-    "uptimeMonth": "91.50%",
-    "uptimeYear": "86.11%",
+    "status": "up",
+    "uptime": "85.98%",
+    "uptimeDay": "86.20%",
+    "uptimeWeek": "86.77%",
+    "uptimeMonth": "91.04%",
+    "uptimeYear": "85.98%",
     "time": 380,
-    "timeDay": 437,
-    "timeWeek": 363,
+    "timeDay": 429,
+    "timeWeek": 368,
     "timeMonth": 424,
     "timeYear": 380,
     "dailyMinutesDown": {
@@ -272,7 +272,7 @@
       "2026-11-29": 521,
       "2026-12-13": 418,
       "2026-12-12": 717,
-      "2026-12-17": 0
+      "2026-12-17": 199
     }
   },
   {
