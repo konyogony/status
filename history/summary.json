@@ -31,7 +31,7 @@
     "time": 237,
     "timeDay": 266,
     "timeWeek": 227,
-    "timeMonth": 224,
+    "timeMonth": 223,
     "timeYear": 237,
     "dailyMinutesDown": {}
   },
@@ -49,7 +49,7 @@
     "time": 251,
     "timeDay": 347,
     "timeWeek": 233,
-    "timeMonth": 225,
+    "timeMonth": 219,
     "timeYear": 251,
     "dailyMinutesDown": {}
   },
@@ -67,7 +67,7 @@
     "time": 224,
     "timeDay": 186,
     "timeWeek": 185,
-    "timeMonth": 205,
+    "timeMonth": 187,
     "timeYear": 224,
     "dailyMinutesDown": {}
   },
@@ -77,15 +77,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/api.konyogony.dev.ico",
     "slug": "stats-api",
     "status": "up",
-    "uptime": "98.09%",
+    "uptime": "98.10%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "98.98%",
-    "uptimeYear": "98.09%",
+    "uptimeYear": "98.10%",
     "time": 461,
     "timeDay": 520,
     "timeWeek": 450,
-    "timeMonth": 453,
+    "timeMonth": 452,
     "timeYear": 461,
     "dailyMinutesDown": {
       "2026-09-26": 562,
@@ -126,7 +126,7 @@
     "time": 1261,
     "timeDay": 1216,
     "timeWeek": 1050,
-    "timeMonth": 1076,
+    "timeMonth": 1073,
     "timeYear": 1261,
     "dailyMinutesDown": {
       "2026-10-11": 36
@@ -146,7 +146,7 @@
     "time": 2133,
     "timeDay": 1854,
     "timeWeek": 1729,
-    "timeMonth": 1772,
+    "timeMonth": 1768,
     "timeYear": 2133,
     "dailyMinutesDown": {
       "2026-10-11": 35
@@ -158,15 +158,15 @@
     "icon": "https://icons.duckduckgo.com/ip3/cdn.konyogony.dev.ico",
     "slug": "zipline-cdn-short-paper-pdf",
     "status": "up",
-    "uptime": "99.97%",
+    "uptime": "99.98%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "99.97%",
+    "uptimeYear": "99.98%",
     "time": 2028,
     "timeDay": 2071,
     "timeWeek": 1740,
-    "timeMonth": 1718,
+    "timeMonth": 1711,
     "timeYear": 2028,
     "dailyMinutesDown": {
       "2026-10-11": 35
@@ -186,7 +186,7 @@
     "time": 2205,
     "timeDay": 1899,
     "timeWeek": 1761,
-    "timeMonth": 1820,
+    "timeMonth": 1813,
     "timeYear": 2205,
     "dailyMinutesDown": {
       "2026-10-11": 34
@@ -206,7 +206,7 @@
     "time": 2104,
     "timeDay": 1950,
     "timeWeek": 1741,
-    "timeMonth": 1806,
+    "timeMonth": 1802,
     "timeYear": 2104,
     "dailyMinutesDown": {
       "2026-10-11": 34
@@ -217,17 +217,17 @@
     "url": "https://konyogony.dev/s/steam",
     "icon": "https://icons.duckduckgo.com/ip3/konyogony.dev.ico",
     "slug": "redirect-steam",
-    "status": "up",
-    "uptime": "86.84%",
-    "uptimeDay": "84.17%",
-    "uptimeWeek": "95.32%",
+    "status": "down",
+    "uptime": "86.91%",
+    "uptimeDay": "84.16%",
+    "uptimeWeek": "95.31%",
     "uptimeMonth": "94.69%",
-    "uptimeYear": "86.84%",
-    "time": 379,
-    "timeDay": 332,
-    "timeWeek": 368,
-    "timeMonth": 425,
-    "timeYear": 379,
+    "uptimeYear": "86.91%",
+    "time": 378,
+    "timeDay": 300,
+    "timeWeek": 354,
+    "timeMonth": 418,
+    "timeYear": 378,
     "dailyMinutesDown": {
       "2026-09-23": 294,
       "2026-09-24": 352,
@@ -274,7 +274,8 @@
       "2026-12-12": 717,
       "2026-12-17": 199,
       "2026-12-25": 270,
-      "2026-12-24": 202
+      "2026-12-24": 202,
+      "2026-12-26": 0
     }
   },
   {
@@ -291,7 +292,7 @@
     "time": 420,
     "timeDay": 573,
     "timeWeek": 441,
-    "timeMonth": 456,
+    "timeMonth": 458,
     "timeYear": 420,
     "dailyMinutesDown": {}
   },
@@ -327,7 +328,7 @@
     "time": 424,
     "timeDay": 589,
     "timeWeek": 492,
-    "timeMonth": 460,
+    "timeMonth": 465,
     "timeYear": 424,
     "dailyMinutesDown": {}
   }
