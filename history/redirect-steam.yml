@@ -1,7 +1,7 @@
 url: https://konyogony.dev/s/steam
-status: up
-code: 200
-responseTime: 437
-lastUpdated: 2027-01-01T03:25:29.904Z
+status: down
+code: 429
+responseTime: 194
+lastUpdated: 2027-01-02T03:00:14.339Z
 startTime: 2026-09-21T14:18:30.991Z
 generator: Upptime <https://github.com/upptime/upptime>
